@@ -1,0 +1,149 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@turf.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "John Doe",
+      "email": "john@user.com",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": "3",
+      "name": "Alice",
+      "email": "alice@user.com",
+      "password": "alice123",
+      "role": "user"
+    },
+    {
+      "id": "bbef",
+      "name": "chandu",
+      "email": "abc@example",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "1690",
+      "name": "chandu",
+      "email": "abc@example.com",
+      "password": "123456",
+      "role": "user"
+    }
+  ],
+  "turfs": [
+    {
+      "id": "1",
+      "title": "Soccer Turf",
+      "location": "Downtown",
+      "price": 500,
+      "description": "Full-size soccer turf"
+    },
+    {
+      "id": "2",
+      "title": "Cricket Ground",
+      "location": "Uptown",
+      "price": 800,
+      "description": "Well-maintained cricket ground with nets"
+    },
+    {
+      "id": "3",
+      "title": "Tennis Court",
+      "location": "West End",
+      "price": 300,
+      "description": "Synthetic tennis court with lights"
+    },
+    {
+      "id": "4",
+      "title": "Basketball Court",
+      "location": "City Center",
+      "price": 400,
+      "description": "Indoor basketball court with seating"
+    },
+    {
+      "id": "5",
+      "title": "Badminton Hall",
+      "location": "East Side",
+      "price": 250,
+      "description": "Air-conditioned indoor badminton hall"
+    }
+  ],
+  "cart": [
+    {
+      "id": "1",
+      "userId": 2,
+      "turfId": 2,
+      "title": "Cricket Ground",
+      "price": 800,
+      "qty": 1
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "turfId": 3,
+      "title": "Tennis Court",
+      "price": 300,
+      "qty": 2
+    },
+    {
+      "id": "dd32",
+      "userId": "1690",
+      "turfId": "1",
+      "title": "Soccer Turf",
+      "price": 500,
+      "qty": 1
+    },
+    {
+      "id": "2a3e",
+      "userId": "1690",
+      "turfId": "2",
+      "title": "Cricket Ground",
+      "price": 800,
+      "qty": 1
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "userId": 2,
+      "items": [
+        {
+          "id": 2,
+          "turfId": 2,
+          "title": "Cricket Ground",
+          "price": 800,
+          "qty": 1
+        },
+        {
+          "id": 3,
+          "turfId": 3,
+          "title": "Tennis Court",
+          "price": 300,
+          "qty": 2
+        }
+      ],
+      "total": 1400,
+      "date": "2025-08-23"
+    },
+    {
+      "id": "2",
+      "userId": 3,
+      "items": [
+        {
+          "id": 4,
+          "turfId": 5,
+          "title": "Badminton Hall",
+          "price": 250,
+          "qty": 3
+        }
+      ],
+      "total": 750,
+      "date": "2025-08-20"
+    }
+  ]
+}
